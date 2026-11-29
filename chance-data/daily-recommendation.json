@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "historical-frequency-not-prediction",
   "date_israel": "2026-11-29",
-  "generated_at_israel": "2026-11-29T01:37:16+02:00",
+  "generated_at_israel": "2026-11-29T05:15:48+02:00",
   "valid_until_date_israel": "2026-11-29",
   "draw_times_local": [
     "09:00",
