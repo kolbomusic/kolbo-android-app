@@ -58,7 +58,7 @@
           "supports_explicit_duration": true
         }
       ],
-      "discovered_at": "2026-12-05T13:29:41.473707+00:00",
+      "discovered_at": "2026-12-06T13:41:29.111183+00:00",
       "id": "chopperblu/ltx-2-5-demo",
       "license_declared": null,
       "pricing_verified": false,
@@ -73,7 +73,7 @@
       "api_host": "https://upsampler-wan-2-2-14b-image-to-video.hf.space",
       "automated_public_demo_probe_candidate": false,
       "capabilities": [],
-      "discovered_at": "2026-12-05T13:29:41.473707+00:00",
+      "discovered_at": "2026-12-06T13:41:29.111183+00:00",
       "id": "Upsampler/wan-2-2-14b-image-to-video",
       "license_declared": null,
       "pricing_verified": false,
@@ -88,7 +88,7 @@
       "api_host": "https://ast-1320-wan-2-2-14b-image-to-video-lightning.hf.space",
       "automated_public_demo_probe_candidate": true,
       "capabilities": [],
-      "discovered_at": "2026-12-05T13:29:41.473707+00:00",
+      "discovered_at": "2026-12-06T13:41:29.111183+00:00",
       "id": "AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
       "license_declared": "apache-2.0",
       "pricing_verified": false,
@@ -100,17 +100,17 @@
       "terms_verified": false
     },
     {
-      "api_host": "https://naicoi-ltx25-image-audio-to-video.hf.space",
+      "api_host": "https://devilking99-image-video-pro.hf.space",
       "automated_public_demo_probe_candidate": false,
       "capabilities": [],
-      "discovered_at": "2026-12-05T13:29:41.473707+00:00",
-      "id": "naicoi/ltx25-image-audio-to-video",
-      "license_declared": "other",
+      "discovered_at": "2026-12-06T13:41:29.111183+00:00",
+      "id": "Devilking99/Image-Video__Pro",
+      "license_declared": null,
       "pricing_verified": false,
       "probe": "not_run",
       "production_eligible": false,
       "source": "huggingface_spaces_official",
-      "space_url": "https://huggingface.co/spaces/naicoi/ltx25-image-audio-to-video",
+      "space_url": "https://huggingface.co/spaces/Devilking99/Image-Video__Pro",
       "status": "schema_not_compatible",
       "terms_verified": false
     },
@@ -118,7 +118,7 @@
       "api_host": "https://waloneai-sdxt-image-to-video.hf.space",
       "automated_public_demo_probe_candidate": false,
       "capabilities": [],
-      "discovered_at": "2026-12-05T13:29:41.473707+00:00",
+      "discovered_at": "2026-12-06T13:41:29.111183+00:00",
       "id": "waloneai/SDXT-Image-To-Video",
       "license_declared": null,
       "pricing_verified": false,
@@ -133,7 +133,7 @@
       "api_host": "https://upsampler-wan-2-2-5b-video.hf.space",
       "automated_public_demo_probe_candidate": false,
       "capabilities": [],
-      "discovered_at": "2026-12-05T13:29:41.473707+00:00",
+      "discovered_at": "2026-12-06T13:41:29.111183+00:00",
       "id": "Upsampler/wan-2-2-5b-video",
       "license_declared": null,
       "pricing_verified": false,
@@ -145,7 +145,7 @@
       "terms_verified": false
     }
   ],
-  "discovered_at": "2026-12-05T13:29:41.473707+00:00",
+  "discovered_at": "2026-12-06T13:41:29.111183+00:00",
   "never_claims_generation_from_metadata": true,
   "verification_level": "metadata_only",
   "version": "3.2.0"
