@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "historical-frequency-not-prediction",
   "date_israel": "2026-12-13",
-  "generated_at_israel": "2026-12-13T09:29:46+02:00",
+  "generated_at_israel": "2026-12-13T11:45:57+02:00",
   "valid_until_date_israel": "2026-12-13",
   "draw_times_local": [
     "09:00",
@@ -16,7 +16,7 @@
   "draw_times_are_sales_closing_times": true,
   "data_source": "External archive attributed in chance-data/source.txt; verify against pais.co.il",
   "last_recorded_draw": {
-    "id": 54070,
+    "id": 54071,
     "date": "2026-12-13"
   },
   "historical_window": 200,
