@@ -58,7 +58,7 @@
           "supports_explicit_duration": true
         }
       ],
-      "discovered_at": "2026-12-27T11:15:36.236761+00:00",
+      "discovered_at": "2026-12-28T13:23:06.148578+00:00",
       "id": "chopperblu/ltx-2-5-demo",
       "license_declared": null,
       "pricing_verified": false,
@@ -70,25 +70,10 @@
       "terms_verified": false
     },
     {
-      "api_host": "https://ast-1320-wan-2-2-14b-image-to-video-lightning.hf.space",
-      "automated_public_demo_probe_candidate": true,
-      "capabilities": [],
-      "discovered_at": "2026-12-27T11:15:36.236761+00:00",
-      "id": "AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
-      "license_declared": "apache-2.0",
-      "pricing_verified": false,
-      "probe": "not_run",
-      "production_eligible": false,
-      "source": "huggingface_spaces_official",
-      "space_url": "https://huggingface.co/spaces/AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
-      "status": "schema_not_compatible",
-      "terms_verified": false
-    },
-    {
       "api_host": "https://upsampler-wan-2-2-14b-image-to-video.hf.space",
       "automated_public_demo_probe_candidate": false,
       "capabilities": [],
-      "discovered_at": "2026-12-27T11:15:36.236761+00:00",
+      "discovered_at": "2026-12-28T13:23:06.148578+00:00",
       "id": "Upsampler/wan-2-2-14b-image-to-video",
       "license_declared": null,
       "pricing_verified": false,
@@ -103,7 +88,7 @@
       "api_host": "https://gtaboss22933-minimax-fast-image-to-video-pi-h3.hf.space",
       "automated_public_demo_probe_candidate": false,
       "capabilities": [],
-      "discovered_at": "2026-12-27T11:15:36.236761+00:00",
+      "discovered_at": "2026-12-28T13:23:06.148578+00:00",
       "id": "Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3",
       "license_declared": "other",
       "pricing_verified": false,
@@ -115,25 +100,10 @@
       "terms_verified": false
     },
     {
-      "api_host": "https://aryansoni27-ltx-2-3.hf.space",
-      "automated_public_demo_probe_candidate": false,
-      "capabilities": [],
-      "discovered_at": "2026-12-27T11:15:36.236761+00:00",
-      "id": "Aryansoni27/LTX-2.3",
-      "license_declared": null,
-      "pricing_verified": false,
-      "probe": "not_run",
-      "production_eligible": false,
-      "source": "huggingface_spaces_official",
-      "space_url": "https://huggingface.co/spaces/Aryansoni27/LTX-2.3",
-      "status": "schema_not_compatible",
-      "terms_verified": false
-    },
-    {
       "api_host": "https://naicoi-ltx25-image-audio-to-video.hf.space",
       "automated_public_demo_probe_candidate": false,
       "capabilities": [],
-      "discovered_at": "2026-12-27T11:15:36.236761+00:00",
+      "discovered_at": "2026-12-28T13:23:06.148578+00:00",
       "id": "naicoi/ltx25-image-audio-to-video",
       "license_declared": "other",
       "pricing_verified": false,
@@ -143,9 +113,39 @@
       "space_url": "https://huggingface.co/spaces/naicoi/ltx25-image-audio-to-video",
       "status": "schema_not_compatible",
       "terms_verified": false
+    },
+    {
+      "api_host": "https://waloneai-sdxt-image-to-video.hf.space",
+      "automated_public_demo_probe_candidate": false,
+      "capabilities": [],
+      "discovered_at": "2026-12-28T13:23:06.148578+00:00",
+      "id": "waloneai/SDXT-Image-To-Video",
+      "license_declared": null,
+      "pricing_verified": false,
+      "probe": "not_run",
+      "production_eligible": false,
+      "source": "huggingface_spaces_official",
+      "space_url": "https://huggingface.co/spaces/waloneai/SDXT-Image-To-Video",
+      "status": "schema_not_compatible",
+      "terms_verified": false
+    },
+    {
+      "api_host": "https://aryansoni27-ltx-2-3.hf.space",
+      "automated_public_demo_probe_candidate": false,
+      "capabilities": [],
+      "discovered_at": "2026-12-28T13:23:06.148578+00:00",
+      "id": "Aryansoni27/LTX-2.3",
+      "license_declared": null,
+      "pricing_verified": false,
+      "probe": "not_run",
+      "production_eligible": false,
+      "source": "huggingface_spaces_official",
+      "space_url": "https://huggingface.co/spaces/Aryansoni27/LTX-2.3",
+      "status": "schema_not_compatible",
+      "terms_verified": false
     }
   ],
-  "discovered_at": "2026-12-27T11:15:36.236761+00:00",
+  "discovered_at": "2026-12-28T13:23:06.148578+00:00",
   "never_claims_generation_from_metadata": true,
   "verification_level": "metadata_only",
   "version": "3.2.0"
